@@ -1,0 +1,252 @@
+.accounts-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: #080909;
+  color: #d6d5cf;
+  font-family: "DM Sans", sans-serif;
+  box-sizing: border-box;
+}
+
+.accounts-header {
+  margin-bottom: 30px;
+}
+
+.accounts-eyebrow,
+.accounts-section-heading p {
+  color: #a68d55;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.accounts-header h1 {
+  color: #dccb91;
+  font-family: "Manrope", sans-serif;
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.accounts-header > div > p:last-child {
+  color: #92928a;
+  font-size: 14px;
+}
+
+.accounts-balance-card {
+  background: linear-gradient(120deg, #29271f, #171817);
+  border: 1px solid #514832;
+  border-radius: 10px;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.accounts-balance-card p {
+  color: #a68d55;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.accounts-balance-card h2 {
+  color: #dccb91;
+  font-size: 32px;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.accounts-balance-card span {
+  color: #aaa99f;
+  font-size: 13px;
+}
+
+.balance-symbol {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #a68d55;
+  border-radius: 50%;
+  color: #dccb91;
+  font-size: 28px;
+}
+
+.accounts-form-section,
+.my-accounts-section {
+  background: #131412;
+  border: 1px solid #30312c;
+  border-radius: 9px;
+  padding: 28px;
+  margin-bottom: 30px;
+}
+
+.accounts-section-heading {
+  margin-bottom: 25px;
+}
+
+.accounts-section-heading p {
+  margin-bottom: 8px;
+}
+
+.accounts-section-heading h2 {
+  color: #dccb91;
+  font-family: "Manrope", sans-serif;
+  font-size: 21px;
+  margin: 0;
+}
+
+.accounts-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.accounts-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.accounts-input-group label {
+  color: #d6d5cf;
+  font-size: 13px;
+}
+
+.accounts-input-group input,
+.accounts-input-group select {
+  width: 100%;
+  box-sizing: border-box;
+  background: #202120;
+  border: 1px solid #393a35;
+  border-radius: 5px;
+  padding: 14px;
+  color: #d6d5cf;
+  font-size: 14px;
+  outline: none;
+}
+
+.accounts-input-group input:focus,
+.accounts-input-group select:focus {
+  border-color: #a68d55;
+}
+
+.accounts-input-group select option {
+  background: #202120;
+  color: #d6d5cf;
+}
+
+.add-account-button {
+  align-self: end;
+  background: #dccb91;
+  color: #11120f;
+  border: none;
+  border-radius: 5px;
+  padding: 14px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-account-button:hover {
+  background: #c5b477;
+}
+
+.accounts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.account-item-card {
+  background: #202120;
+  border: 1px solid #393a35;
+  border-radius: 8px;
+  padding: 23px;
+  transition: 0.3s;
+}
+
+.account-item-card:hover {
+  border-color: #a68d55;
+  transform: translateY(-3px);
+}
+
+.account-item-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  gap: 10px;
+}
+
+.account-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #a68d55;
+  border-radius: 50%;
+  color: #dccb91;
+  font-size: 18px;
+}
+
+.account-type {
+  color: #a68d55;
+  font-size: 11px;
+  text-align: right;
+}
+
+.account-item-card h3 {
+  color: #d6d5cf;
+  font-size: 16px;
+  margin-bottom: 22px;
+}
+
+.account-item-card p {
+  color: #85857d;
+  font-size: 12px;
+}
+
+.account-item-card h2 {
+  color: #dccb91;
+  font-size: 23px;
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.accounts-empty {
+  color: #85857d;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .accounts-page {
+    padding: 22px 15px;
+  }
+
+  .accounts-form-section,
+  .my-accounts-section {
+    padding: 20px;
+  }
+
+  .accounts-form {
+    grid-template-columns: 1fr;
+  }
+
+  .accounts-balance-card {
+    padding: 22px;
+  }
+
+  .accounts-balance-card h2 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 400px) {
+  .balance-symbol {
+    display: none;
+  }
+}

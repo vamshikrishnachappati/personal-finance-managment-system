@@ -1,0 +1,15 @@
+# Core Framework & Server
+fastapi[standard]
+uvicorn[standard]
+# Database (include only the one you use)
+pymongo                  # For MongoDB
+mysql-connector-python   # For MySQL
+ sqlalchemy             # Optional ORM for SQL databases
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
+# Utilities
+python-dotenv            # For reading .env files
+email-validator
+pwdlib[argon2]
+PyJWT

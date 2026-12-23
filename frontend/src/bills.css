@@ -1,0 +1,173 @@
+/* Main Page */
+
+.bills-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 35px;
+  box-sizing: border-box;
+  background: #080909;
+  color: #d6d5cf;
+  font-family: "DM Sans", sans-serif;
+}
+
+.bills-page h1 {
+  color: #dccb91;
+  font-family: "Manrope", sans-serif;
+  font-size: 30px;
+  margin: 0 0 30px;
+}
+
+.bills-page h2 {
+  color: #dccb91;
+  font-size: 21px;
+  margin: 0 0 20px;
+}
+
+.bills-page h3 {
+  color: #e0d7b9;
+  font-size: 17px;
+  margin: 0 0 15px;
+}
+
+.bills-page p {
+  color: #a6a49a;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Add Bill Form */
+
+.bills-page form {
+  background: #171817;
+  border: 1px solid #39382f;
+  border-radius: 12px;
+  padding: 28px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 35px;
+}
+
+.bills-page form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #0d0e0d;
+  color: #e5e1d5;
+  border: 1px solid #44443b;
+  border-radius: 7px;
+  outline: none;
+  font-size: 13px;
+}
+
+.bills-page form input:focus {
+  border-color: #b49a60;
+}
+
+.bills-page form input::placeholder {
+  color: #77776f;
+}
+
+.bills-page form input[type="date"] {
+  color-scheme: dark;
+}
+
+.bills-page form button {
+  grid-column: span 2;
+  padding: 14px;
+  background: #dccb91;
+  color: #171714;
+  border: none;
+  border-radius: 7px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.bills-page form button:hover {
+  background: #c6b477;
+}
+
+/* Section Dividers */
+
+.bills-page hr {
+  border: none;
+  border-top: 1px solid #34342e;
+  margin: 35px 0;
+}
+
+/* Bill Cards */
+
+.bills-page > div:not(.something) {
+  box-sizing: border-box;
+}
+
+.bills-page h2 + div,
+.bills-page h2 + p {
+  margin-top: 15px;
+}
+
+/* Upcoming, Pending and Paid Cards */
+
+.bills-page h2 ~ div:not(form) {
+  background: #171817;
+  border: 1px solid #39382f;
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 16px;
+  transition: 0.25s;
+}
+
+.bills-page h2 ~ div:not(form):hover {
+  border-color: #a68d55;
+}
+
+.bills-page h2 ~ div h3 {
+  color: #dccb91;
+}
+
+.bills-page h2 ~ div p {
+  margin: 8px 0;
+}
+
+/* Mark as Paid Button */
+
+.bills-page button:not(form button) {
+  background: transparent;
+  color: #dccb91;
+  border: 1px solid #a68d55;
+  border-radius: 6px;
+  padding: 10px 17px;
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.bills-page button:not(form button):hover {
+  background: #dccb91;
+  color: #171714;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+  .bills-page {
+    padding: 22px 15px;
+  }
+
+  .bills-page h1 {
+    font-size: 25px;
+  }
+
+  .bills-page form {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .bills-page form button {
+    grid-column: span 1;
+  }
+}

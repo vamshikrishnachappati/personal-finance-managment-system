@@ -1,0 +1,119 @@
+.register-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  background: #080909;
+  color: #d6d5cf;
+  font-family: "DM Sans", sans-serif;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 40px;
+  background: #171817;
+  border: 1px solid #514832;
+  border-radius: 12px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.45);
+  box-sizing: border-box;
+}
+
+.register-logo {
+  display: inline-block;
+  padding: 10px 13px;
+  margin-bottom: 25px;
+  border: 1px solid #a68d55;
+  color: #dccb91;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.register-tag {
+  color: #a68d55;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.register-card h2 {
+  color: #dccb91;
+  font-family: "Manrope", sans-serif;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.register-subtitle {
+  color: #999890;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-card label {
+  color: #d6d5cf;
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+
+.register-card input {
+  background: #202120;
+  border: 1px solid #393a35;
+  border-radius: 5px;
+  padding: 14px;
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 22px;
+  outline: none;
+}
+
+.register-card input:focus {
+  border-color: #a68d55;
+}
+
+.register-card button {
+  background: #dccb91;
+  color: #11120f;
+  border: none;
+  border-radius: 5px;
+  padding: 15px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-card button:hover {
+  background: #c5b477;
+}
+
+.register-login {
+  text-align: center;
+  color: #999890;
+  font-size: 13px;
+  margin-top: 25px;
+}
+
+.register-login a {
+  color: #dccb91;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-login a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 28px 22px;
+  }
+}
