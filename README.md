@@ -136,11 +136,7 @@ Frontend URL:
 
 Create the MySQL database:
 
-```sql
-CREATE DATABASE personal_finance_db;
-```
 
-Configure the database connection details in the backend `.env` file according to your local MySQL setup.
 
 ## Security
 
